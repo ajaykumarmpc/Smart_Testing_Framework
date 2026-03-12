@@ -55,11 +55,11 @@ This framework is an example of independently developed technical work in automa
 
 ## Contact
 
-**Developer**: PA
+**Developer**: AJ
 
-**Email**: 21wh1a6657@bvrithyderabad.edu.in
+**Email**: ajaykumarmpc90@gmail.com
 
-**GitHub**: PRAGNA1701
+**GitHub**: ajaykumarmpc
 
  
 
